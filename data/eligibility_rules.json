@@ -1,0 +1,72 @@
+{
+  "notice": "SYNTHETIC ACADEMIC CASE STUDY ONLY. Gucci is only the scenario label; no real Gucci data or policies are included.",
+  "fictional_policy_owner": "Aurelia Atelier, a fictional jewellery retailer",
+  "policy_selection": "Select policy by purchase_date; calculate return/warranty elapsed time from delivered_on.",
+  "date_rules": {
+    "return_window_days": 30,
+    "warranty_months": 24,
+    "calendar_days": true,
+    "inclusive_boundary": true
+  },
+  "policy_versions": [
+    {
+      "id": "AA-RET-2025-A",
+      "effective_from": "2025-01-01",
+      "effective_to": "2025-12-31",
+      "return_window_days": 30,
+      "warranty_months": 24,
+      "refund_allowed": true,
+      "replacement_allowed": true,
+      "repair_allowed": true,
+      "evidence_required": true
+    },
+    {
+      "id": "AA-RET-2026-B",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "return_window_days": 30,
+      "warranty_months": 24,
+      "refund_allowed": true,
+      "replacement_allowed": true,
+      "repair_allowed": true,
+      "evidence_required": true
+    },
+    {
+      "id": "AA-RET-OVERLAP-X",
+      "effective_from": "2026-11-15",
+      "effective_to": "2026-11-30",
+      "return_window_days": 30,
+      "warranty_months": 24,
+      "refund_allowed": true,
+      "replacement_allowed": true,
+      "repair_allowed": true,
+      "evidence_required": true,
+      "test_case": "Overlaps AA-RET-2026-B; multiple matches require human review."
+    }
+  ],
+  "resolution_options": {
+    "refund": "manager approval required",
+    "replacement": "stock confirmation and manager approval required",
+    "repair": "service assessment and manager approval required",
+    "escalation": "always available"
+  },
+  "routing_rules": {
+    "missing_order": "human_review",
+    "duplicate_suspected": "human_review",
+    "policy_conflict": "human_review",
+    "missing_evidence": "request_evidence_or_human_review",
+    "authenticity_concern": "specialist_human_review",
+    "extra_compensation": "authorised_manager_review"
+  },
+  "guardrails": {
+    "may_retrieve": true,
+    "may_calculate": true,
+    "may_compare": true,
+    "may_recommend": true,
+    "may_save_case": true,
+    "may_issue_refund": false,
+    "may_approve_replacement": false,
+    "may_promise_compensation": false,
+    "final_decision_owner": "Authorised customer-care manager"
+  }
+}

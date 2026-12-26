@@ -1,0 +1,31 @@
+product_id,product_name,category,product_type,material,list_price,synthetic_record
+PROD001,Aster Ring 01,Jewellery,Ring,gold vermeil,138.35,True
+PROD002,Luna Necklace 02,Jewellery,Necklace,gold vermeil,1856.83,True
+PROD003,Mira Bracelet 03,Jewellery,Bracelet,gold vermeil,2404.65,True
+PROD004,Mira Earrings 04,Jewellery,Earrings,sterling silver,2859.01,True
+PROD005,Aster Pendant 05,Jewellery,Pendant,18k gold,1233.39,True
+PROD006,Luna Brooch 06,Jewellery,Brooch,18k gold,1591.53,True
+PROD007,Sol Ring 07,Jewellery,Ring,18k gold,4036.72,True
+PROD008,Celeste Necklace 08,Jewellery,Necklace,sterling silver,2715.61,True
+PROD009,Celeste Bracelet 09,Jewellery,Bracelet,gold vermeil,3936.37,True
+PROD010,Luna Earrings 10,Jewellery,Earrings,platinum,1542.74,True
+PROD011,Luna Pendant 11,Jewellery,Pendant,sterling silver,1202.83,True
+PROD012,Luna Brooch 12,Jewellery,Brooch,gold vermeil,3210.79,True
+PROD013,Sol Ring 13,Jewellery,Ring,gold vermeil,1929.51,True
+PROD014,Luna Necklace 14,Jewellery,Necklace,platinum,3802.84,True
+PROD015,Aster Bracelet 15,Jewellery,Bracelet,gold vermeil,495.5,True
+PROD016,Aster Earrings 16,Jewellery,Earrings,sterling silver,2317.6,True
+PROD017,Mira Pendant 17,Jewellery,Pendant,gold vermeil,1631.76,True
+PROD018,Aster Brooch 18,Jewellery,Brooch,platinum,1599.69,True
+PROD019,Celeste Ring 19,Jewellery,Ring,platinum,4035.18,True
+PROD020,Mira Necklace 20,Jewellery,Necklace,gold vermeil,646.59,True
+PROD021,Mira Bracelet 21,Jewellery,Bracelet,18k gold,2387.95,True
+PROD022,Sol Earrings 22,Jewellery,Earrings,18k gold,4109.5,True
+PROD023,Sol Pendant 23,Jewellery,Pendant,sterling silver,3419.75,True
+PROD024,Celeste Brooch 24,Jewellery,Brooch,sterling silver,497.04,True
+PROD025,Mira Ring 25,Jewellery,Ring,18k gold,900.12,True
+PROD026,Luna Necklace 26,Jewellery,Necklace,sterling silver,1369.56,True
+PROD027,Mira Bracelet 27,Jewellery,Bracelet,gold vermeil,3148.23,True
+PROD028,Orion Earrings 28,Jewellery,Earrings,18k gold,1258.84,True
+PROD029,Luna Pendant 29,Jewellery,Pendant,platinum,3451.96,True
+PROD030,Sol Brooch 30,Jewellery,Brooch,18k gold,291.6,True

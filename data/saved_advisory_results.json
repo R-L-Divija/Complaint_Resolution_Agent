@@ -1,0 +1,108 @@
+[
+    {
+        "case_id": "CASE-C0913F31AC",
+        "saved_at": "2026-12-15T10:00:14.344226+00:00",
+        "order_id": "ORD00001",
+        "complaint_id": "CMP00001",
+        "policy_id": "AA-RET-2025-A",
+        "eligibility_result": {
+            "success": true,
+            "status": "human_review",
+            "policy_owner": "Aurelia Atelier, a fictional jewellery retailer",
+            "notice": "SYNTHETIC ACADEMIC CASE STUDY ONLY. Gucci is only the scenario label; no real Gucci data or policies are included.",
+            "policy_id": "AA-RET-2025-A",
+            "policy_selection_date": "2025-02-05",
+            "order_id": "ORD00001",
+            "complaint_id": "CMP00001",
+            "return_check": {
+                "delivered_on": "2025-02-12",
+                "complaint_logged_on": "2026-03-07",
+                "elapsed_days": 388,
+                "allowed_days": 30,
+                "within_return_window": false
+            },
+            "warranty_check": {
+                "delivered_on": "2025-02-12",
+                "warranty_deadline": "2027-02-12",
+                "allowed_months": 24,
+                "within_warranty_period": true,
+                "assessment": "Issue type is not covered by an automatic defect check. Human assessment may be required."
+            },
+            "evidence_status": "missing",
+            "human_review_reasons": [
+                "Required evidence is missing. Request evidence or refer for human review."
+            ],
+            "sources": [
+                "data/eligibility_rules.json",
+                "data/returns_policy.pdf",
+                "data/warranty_policy.pdf"
+            ],
+            "final_decision": "Must be made by an authorised customer-care manager.",
+            "approval_given": false
+        },
+        "resolution_comparison": {
+            "success": true,
+            "order_id": "ORD00001",
+            "complaint_id": "CMP00001",
+            "policy_id": "AA-RET-2025-A",
+            "options_compared": [
+                {
+                    "option": "Refund",
+                    "status": "not_currently_eligible",
+                    "reason": "The return period or evidence requirement is not satisfied.",
+                    "policy_condition": "manager approval required",
+                    "manager_approval_required": true,
+                    "approval_given": false
+                },
+                {
+                    "option": "Replacement",
+                    "status": "not_currently_eligible",
+                    "reason": "The return period or evidence requirement is not satisfied.",
+                    "policy_condition": "stock confirmation and manager approval required",
+                    "stock_confirmation_required": true,
+                    "manager_approval_required": true,
+                    "approval_given": false
+                },
+                {
+                    "option": "Repair",
+                    "status": "not_currently_eligible",
+                    "reason": "The warranty, evidence or issue assessment requires further review.",
+                    "policy_condition": "service assessment and manager approval required",
+                    "service_assessment_required": true,
+                    "manager_approval_required": true,
+                    "approval_given": false
+                },
+                {
+                    "option": "Escalation",
+                    "status": "available",
+                    "reason": "The case can be referred to an authorised customer-care manager.",
+                    "policy_condition": "always available",
+                    "manager_review_required": true,
+                    "approval_given": false
+                }
+            ],
+            "recommendation": "Escalation is recommended because additional evidence or human review is required.",
+            "human_review_reasons": [
+                "Required evidence is missing. Request evidence or refer for human review."
+            ],
+            "final_decision": "Authorised customer-care manager",
+            "approval_given": false
+        },
+        "human_review_reasons": [
+            "Required evidence is missing. Request evidence or refer for human review."
+        ],
+        "sources": [
+            "data/eligibility_rules.json",
+            "data/returns_policy.pdf",
+            "data/warranty_policy.pdf"
+        ],
+        "final_decision": "Pending authorised customer-care manager decision.",
+        "approval_given": false,
+        "limitations": [
+            "This is an advisory result, not a final decision.",
+            "Manufacturing defects require human/service assessment.",
+            "Refunds, replacements and repairs require authorised approval.",
+            "No refund or replacement has been issued."
+        ]
+    }
+]
